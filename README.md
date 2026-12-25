@@ -7,6 +7,7 @@
 ## 目录结构
 
 ```text
+mobile-feed.json         # 可选，发现页默认标签
 projects/
 └── <resource-id>/
     ├── resource.json
@@ -18,7 +19,8 @@ projects/
 - `resource.json` 必须符合 `schema/resource-v1.schema.json`。
 - `banner.jpg` 可选；没有预览图时由客户端使用默认图片。
 - `tags` 用于客户端识别特殊资源类型；Mini 游戏使用 `minigame`。
-- Dora Go 在发现页的作品目录中列出当前作品的标签。默认选择 `mobile-feed`（全部发现作品）。选择具体标签后，作品必须同时具有每个所选标签。至少保留一个标签。
+- 在 Dora Go 发现页点筛选按钮或按 Y 可直接调整标签。作品目录也提供相同的筛选。多选取交集，至少保留一个标签，重置显示全部发现作品。
+- 根目录的 [mobile-feed.json](mobile-feed.json) 用 `defaultTag` 指定首次浏览时的推荐标签，格式见 [schema](schema/mobile-feed.schema.json)。当前推荐 `ktr-2026`。配置缺失、无效或标签没有可展示作品时显示全部。已保存的有效选择优先，包括用户主动选择的全部作品。
 - [KTR 掌机赛道](events/ktr-2026.md)使用 `ktr-2026`，可搭配 `gamepad`（手柄）或 `touch`（触屏）。
 - `mobile-feed` 标签用于移动端发现列表。原生作品需要 `runnable: true` 和运行入口；仅提供源码的作品可使用 `runnable: false`、空入口及可选 HTTPS `playUrl`，在移动端打开在线试玩。
 - [2026 社区小游戏征集活动](events/minigame-2026.md)累计收录 142 个作品，包含当前活动列表全部 140 个作品及 2 个保留的旧条目，附原始资料链接和封面。
