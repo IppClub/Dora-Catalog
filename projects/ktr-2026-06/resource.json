@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-06",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守望 · 永昌",
+    "en": "守望 · 永昌"
+  },
+  "description": {
+    "zh-Hans": "跟随关卡引导，移动角色，守住永昌。",
+    "en": "Follow the tutorial and move your character to defend Yongchang."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守望 · 永昌",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.18.20",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/xingwangzhe/watch-yongchang.git"
+        }
+      ],
+      "tag": "v1.18.20"
+    }
+  ]
+}

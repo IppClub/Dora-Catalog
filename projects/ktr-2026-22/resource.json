@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-22",
+  "status": "active",
+  "title": {
+    "zh-Hans": "灯照永昌：三日两夜归乡录",
+    "en": "灯照永昌：三日两夜归乡录"
+  },
+  "description": {
+    "zh-Hans": "按 A 进入第一幕，推进对话后用方向键查看随身物品。",
+    "en": "Press A to enter Act One. After the dialogue, use the D-pad to inspect your belongings."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "灯照永昌：三日两夜归乡录",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/GEYUANwuqi/Lamp-Over-Yongchang.git"
+        }
+      ]
+    }
+  ]
+}

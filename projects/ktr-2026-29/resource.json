@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-29",
+  "status": "active",
+  "title": {
+    "zh-Hans": "过路人",
+    "en": "过路人"
+  },
+  "description": {
+    "zh-Hans": "等片头结束后，沿街道完成教学，按 Start 暂停。",
+    "en": "Wait for the intro, then follow the street tutorial. Press Start to pause."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "过路人",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.3",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ReederGDC/the-passerby.git"
+        }
+      ],
+      "tag": "v1.3"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-26",
+  "status": "active",
+  "title": {
+    "zh-Hans": "王国防线",
+    "en": "王国防线"
+  },
+  "description": {
+    "zh-Hans": "选择地图进入战场，用手柄选取卡牌布置防线。",
+    "en": "Choose a map and select cards to set up your defenses."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "王国防线",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.3-ktr",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/Natsume_lth/KingdomDefense.git"
+        }
+      ],
+      "tag": "v1.0.3-ktr"
+    }
+  ]
+}

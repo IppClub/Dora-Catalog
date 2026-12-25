@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-08",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守望",
+    "en": "守望"
+  },
+  "description": {
+    "zh-Hans": "片头结束后向右选择同伴。用左摇杆指向“知道了”，按 A 确认，进关后按 X 放灯。",
+    "en": "After the intro, choose a companion. Point at the tutorial button with the left stick and press A. Place lamps with X."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守望",
+      "path": "project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "osgj-2026-ktr-preview-1",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/2603_95242242/shouwang.git"
+        }
+      ],
+      "tag": "osgj-2026-ktr-preview-1"
+    }
+  ]
+}

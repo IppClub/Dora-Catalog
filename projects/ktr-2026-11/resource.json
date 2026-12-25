@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-11",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌烽火录",
+    "en": "永昌烽火录"
+  },
+  "description": {
+    "zh-Hans": "从城防地图上选择地点，查看各处守备。",
+    "en": "Select locations on the map to inspect the city defenses."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌烽火录",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/Koikokokokoro/Yongchang-Beacon.git"
+        }
+      ]
+    }
+  ]
+}

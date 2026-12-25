@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-25",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守or望",
+    "en": "守or望"
+  },
+  "description": {
+    "zh-Hans": "进入布防后移动光标，按 X 打开建造列表，按 Start 开始第一天。",
+    "en": "Move the cursor, press X to build and Start to begin day one."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守or望",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/2403_88959764/cat_watch.git"
+        }
+      ]
+    }
+  ]
+}

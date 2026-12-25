@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-14",
+  "status": "active",
+  "title": {
+    "zh-Hans": "一舟两岸",
+    "en": "一舟两岸"
+  },
+  "description": {
+    "zh-Hans": "按 A 进入序章，跟随教学，在两岸之间行舟。",
+    "en": "Press A for the prologue and follow the tutorial to navigate the river."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "一舟两岸",
+      "path": "GodotGame/project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.0",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/gcw_vURKdbAY/yizhou-liangan.git"
+        }
+      ],
+      "tag": "v1.0.0"
+    }
+  ]
+}

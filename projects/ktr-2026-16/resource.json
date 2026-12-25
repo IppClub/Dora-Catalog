@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-16",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌御潮",
+    "en": "永昌御潮"
+  },
+  "description": {
+    "zh-Hans": "触屏点“开始游戏”，选择难度并开战。点空置塔位布防。",
+    "en": "Tap Start, choose a difficulty and enter battle. Tap empty tower sites to build."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "touch",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌御潮",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.0",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/haiyangxing4521/yongchang-yu-chao.git"
+        }
+      ],
+      "tag": "v1.0.0"
+    }
+  ]
+}

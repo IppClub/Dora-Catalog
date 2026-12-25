@@ -1,0 +1,47 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-18",
+  "status": "active",
+  "title": {
+    "zh-Hans": "筹海图编：潮起永昌",
+    "en": "筹海图编：潮起永昌"
+  },
+  "description": {
+    "zh-Hans": "选择章节进入战场，查看沿海防线。",
+    "en": "Choose a chapter and enter the battlefield to explore coastal defenses."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "筹海图编：潮起永昌",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/gcw_5UVGzRL8/Tide-Rising.git"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-32",
+  "status": "active",
+  "title": {
+    "zh-Hans": "临河守望",
+    "en": "临河守望"
+  },
+  "description": {
+    "zh-Hans": "用十字键移动光标，按 A 确认，在加号位置建造城墙。",
+    "en": "Move the cursor with the D-pad and press A on a plus sign to build a wall."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "临河守望",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.4-dora",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/LZofGod/Riverwatch.git"
+        }
+      ],
+      "tag": "v1.4-dora"
+    }
+  ]
+}

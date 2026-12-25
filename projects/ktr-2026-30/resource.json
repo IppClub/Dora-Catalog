@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-30",
+  "status": "active",
+  "title": {
+    "zh-Hans": "如常 / / As Usual : Don't Forget",
+    "en": "如常 / / As Usual : Don't Forget"
+  },
+  "description": {
+    "zh-Hans": "选择章节后按 A 推进对白，按 Y 回看，按 Start 打开菜单。",
+    "en": "Choose a chapter, then press A for dialogue, Y for history and Start for the menu."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "如常 / / As Usual : Don't Forget",
+      "path": "project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.3-dora-ktr",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/LimitlessInfinity/2026opgj.git"
+        }
+      ],
+      "tag": "v1.0.3-dora-ktr"
+    }
+  ]
+}

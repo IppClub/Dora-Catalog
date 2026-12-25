@@ -152,6 +152,23 @@
           "type": "string",
           "minLength": 1,
           "description": "Dora module path used for launch metadata. It may omit the language extension, such as AI Fighter/init, and need not name an extensionless file."
+        },
+        "scene": {
+          "type": "string",
+          "maxLength": 512,
+          "pattern": "^res://(?!.*(?:^|/)\\.{1,2}/)(?!\\.{1,2}/)(?:[^/:\\\\]+/)*[^/:\\\\]+\\.tscn$"
+        }
+      },
+      "if": {
+        "required": [
+          "scene"
+        ]
+      },
+      "then": {
+        "properties": {
+          "path": {
+            "pattern": "(^|/)project\\.godot$"
+          }
         }
       }
     },

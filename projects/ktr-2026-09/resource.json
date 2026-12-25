@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-09",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌烽灯",
+    "en": "永昌烽灯"
+  },
+  "description": {
+    "zh-Hans": "按 A 开局，按 X 操作烽灯，关注北门的变化。",
+    "en": "Press A to begin and X to operate the beacon. Watch the north gate."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "love2d"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌烽灯",
+      "path": "dora-love2d/main.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v6.2",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/yili142857/yongchang-beacon.git"
+        }
+      ],
+      "tag": "v6.2"
+    }
+  ]
+}

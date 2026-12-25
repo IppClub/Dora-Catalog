@@ -18,9 +18,12 @@ projects/
 - `resource.json` 必须符合 `schema/resource-v1.schema.json`。
 - `banner.jpg` 可选；没有预览图时由客户端使用默认图片。
 - `tags` 用于客户端识别特殊资源类型；Mini 游戏使用 `minigame`。
+- Dora Go 在发现页的作品目录中列出当前作品的标签。默认选择 `mobile-feed`（全部发现作品）。选择具体标签后，作品必须同时具有每个所选标签。至少保留一个标签。
+- [KTR 掌机赛道](events/ktr-2026.md)使用 `ktr-2026`，可搭配 `gamepad`（手柄）或 `touch`（触屏）。
 - `mobile-feed` 标签用于移动端发现列表。原生作品需要 `runnable: true` 和运行入口；仅提供源码的作品可使用 `runnable: false`、空入口及可选 HTTPS `playUrl`，在移动端打开在线试玩。
 - [2026 社区小游戏征集活动](events/minigame-2026.md)累计收录 142 个作品，包含当前活动列表全部 140 个作品及 2 个保留的旧条目，附原始资料链接和封面。
 - 项目资源始终从 `versions[].sources[].url` 指向的公开 Git 仓库取得。
+- Godot 工程可直接指向根目录或子目录的 `project.godot`。如需覆盖默认场景，可在同一入口添加 `"scene": "res://ui/handheld.tscn"`。场景须在该工程内。LÖVE 工程使用 `love2d` 标签并指向 `main.lua`。
 - `entrypoints[].path` 是 Dora 运行入口，可以使用 `AI Fighter/init` 这样的无扩展名模块路径；不要求仓库存在同名的无扩展名文件。
 
 ## 添加项目

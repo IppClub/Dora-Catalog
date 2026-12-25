@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-07",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌堡--守城",
+    "en": "永昌堡--守城"
+  },
+  "description": {
+    "zh-Hans": "按 Start 进入守城战，左右移动，照看城墙两侧。",
+    "en": "Press Start and move along the wall to defend both sides."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌堡--守城",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0-ktr",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ww_666/2026youxi.git"
+        }
+      ],
+      "tag": "v1.0-ktr"
+    }
+  ]
+}

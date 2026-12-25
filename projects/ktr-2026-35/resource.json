@@ -1,0 +1,49 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-35",
+  "status": "active",
+  "title": {
+    "zh-Hans": "潮有信",
+    "en": "潮有信"
+  },
+  "description": {
+    "zh-Hans": "从掌机场景开始旅程，用手柄移动并与沿途人物互动。",
+    "en": "Explore the handheld edition with the controller and interact with characters along the way."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "潮有信",
+      "path": "project.godot",
+      "scene": "res://ui/handheld.tscn"
+    }
+  ],
+  "versions": [
+    {
+      "name": "ktr-v1.0.1",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/Sufox233/chaoyouxin.git"
+        }
+      ],
+      "tag": "ktr-v1.0.1"
+    }
+  ]
+}

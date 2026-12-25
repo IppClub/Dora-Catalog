@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-23",
+  "status": "active",
+  "title": {
+    "zh-Hans": "山中二十年",
+    "en": "山中二十年"
+  },
+  "description": {
+    "zh-Hans": "确认进入剧情，读完引导后用方向键移动。",
+    "en": "Confirm to begin the story, then use the D-pad to move after the tutorial."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "山中二十年",
+      "path": "project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.4.0-ktr",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/dawnfirezhu/twenty-years-in-the-mountain.git"
+        }
+      ],
+      "tag": "v1.4.0-ktr"
+    }
+  ]
+}

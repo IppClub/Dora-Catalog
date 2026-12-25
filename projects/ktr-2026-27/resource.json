@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-27",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守望之间",
+    "en": "守望之间"
+  },
+  "description": {
+    "zh-Hans": "进入战场守住防线，按 Start 暂停。",
+    "en": "Enter battle and hold the line. Press Start to pause."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守望之间",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v2.1.0-ktr",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/wjh-0070119/yongchang-zhijian.git"
+        }
+      ],
+      "tag": "v2.1.0-ktr"
+    }
+  ]
+}

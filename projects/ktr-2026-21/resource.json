@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-21",
+  "status": "active",
+  "title": {
+    "zh-Hans": "水乡摆渡人",
+    "en": "水乡摆渡人"
+  },
+  "description": {
+    "zh-Hans": "在水乡推进故事，随时打开存档页记录行程。",
+    "en": "Follow the story in the waterside village and use the save menu to record your journey."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "水乡摆渡人",
+      "path": "KTRGame/project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "ktr-v1.0.0",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/cc99626/water-town-ferryman-release.git"
+        }
+      ],
+      "tag": "ktr-v1.0.0"
+    }
+  ]
+}

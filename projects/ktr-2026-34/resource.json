@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-34",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守望残符",
+    "en": "守望残符"
+  },
+  "description": {
+    "zh-Hans": "用十字键微调光标，按 A 选择存档位，进入森林推进对白。",
+    "en": "Use the D-pad and A to choose a save slot and enter the forest."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "godot"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守望残符",
+      "path": "game/project.godot"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.0-osgj2026",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/tiantuoQAQ/shouwangcanfu.git"
+        }
+      ],
+      "tag": "v1.0.0-osgj2026"
+    }
+  ]
+}

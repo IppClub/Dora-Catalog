@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-20",
+  "status": "active",
+  "title": {
+    "zh-Hans": "更鼓·最后一夜",
+    "en": "更鼓·最后一夜"
+  },
+  "description": {
+    "zh-Hans": "按 A 推进对白，按 X 查看记录，按 Start 回到剧情。",
+    "en": "Advance dialogue with A, open the log with X and return with Start."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "更鼓·最后一夜",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.0",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/Ipeok/OSGJ.git"
+        }
+      ],
+      "tag": "v1.0.0"
+    }
+  ]
+}

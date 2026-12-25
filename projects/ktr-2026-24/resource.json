@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-24",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌前夜",
+    "en": "永昌前夜"
+  },
+  "description": {
+    "zh-Hans": "按 A 推进对白，进入室内后左右移动。注意 Start 会返回标题。",
+    "en": "Advance dialogue with A and move left or right indoors. Start returns to the title screen."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌前夜",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v2.0.3",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/wjh-0070119/yongchang-qianye.git"
+        }
+      ],
+      "tag": "v2.0.3"
+    }
+  ]
+}

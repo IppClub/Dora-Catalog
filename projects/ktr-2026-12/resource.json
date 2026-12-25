@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-12",
+  "status": "active",
+  "title": {
+    "zh-Hans": "永昌灯阵",
+    "en": "永昌灯阵"
+  },
+  "description": {
+    "zh-Hans": "按 A 进入布阵，施放灯阵，按 Start 调整设置。",
+    "en": "Press A to arrange lamps and Start to open settings."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "gamepad",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "永昌灯阵",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.1.3",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/Jade313/2026osgame_jasper212.git"
+        }
+      ],
+      "tag": "v1.1.3"
+    }
+  ]
+}

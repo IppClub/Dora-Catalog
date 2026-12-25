@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-33",
+  "status": "active",
+  "title": {
+    "zh-Hans": "守城望海志",
+    "en": "守城望海志"
+  },
+  "description": {
+    "zh-Hans": "触屏点击标题的红印，读完序章后在主城选择民居并点击地块建造。",
+    "en": "Tap the seal, read the prologue and place a house on a city plot."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "touch",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "守城望海志",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v0.1.4",
+      "publishedAt": "2026-12-25T15:18:03.329798Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/weixin_46272487/shouwang.git"
+        }
+      ],
+      "tag": "v0.1.4"
+    }
+  ]
+}
