@@ -8,8 +8,8 @@
     "en": "Phantom Land"
   },
   "description": {
-    "zh-Hans": "点选棋子，沿绿格走到“开始游戏”。拖动骰子获得行动点。首次选关若黑屏，请退出试玩后重进。",
-    "en": "Tap your piece and follow the green tiles to Start. Drag the die to roll. If level selection goes black the first time, exit and relaunch."
+    "zh-Hans": "点选棋子，沿绿格走到“开始游戏”。拖动骰子获得行动点。",
+    "en": "Tap your piece and follow the green tiles to Start. Drag the die to roll."
   },
   "categories": [
     "Game",
