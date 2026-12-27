@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-dismantlism",
+  "status": "active",
+  "title": {
+    "zh-Hans": "Dismantlism",
+    "en": "Dismantlism"
+  },
+  "description": {
+    "zh-Hans": "拖拽物品，在两种场景间完成分类。",
+    "en": "Drag objects to sort them between two worlds."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "Dismantlism",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-Dismantlism.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-Dismantlism.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-Dismantlism.git"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-steel-tempest",
+  "status": "active",
+  "title": {
+    "zh-Hans": "钢铁风暴 · 第八个信号",
+    "en": "Steel Tempest"
+  },
+  "description": {
+    "zh-Hans": "驾驶机甲，在战斗间隙选择升级。",
+    "en": "Pilot a mech and choose upgrades between waves."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "Steel Tempest",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-Steel-Tempest.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-Steel-Tempest.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-Steel-Tempest.git"
+        }
+      ]
+    }
+  ]
+}

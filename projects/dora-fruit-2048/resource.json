@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-fruit-2048",
+  "status": "active",
+  "title": {
+    "zh-Hans": "水果 2048",
+    "en": "Fruit 2048"
+  },
+  "description": {
+    "zh-Hans": "滑动水果，把相同的水果合成更大的水果。",
+    "en": "Swipe to merge matching fruits."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "Fruit 2048",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-Fruit-2048.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-Fruit-2048.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-Fruit-2048.git"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-ai-fighter",
+  "status": "active",
+  "title": {
+    "zh-Hans": "AI 格斗家",
+    "en": "AI Fighter"
+  },
+  "description": {
+    "zh-Hans": "点击学员配置装备，训练后挑战首领。",
+    "en": "Train fighters and challenge the boss."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "AI Fighter",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-AI-Fighter.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-AI-Fighter.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-AI-Fighter.git"
+        }
+      ]
+    }
+  ]
+}

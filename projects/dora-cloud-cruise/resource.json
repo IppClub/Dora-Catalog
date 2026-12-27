@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-cloud-cruise",
+  "status": "active",
+  "title": {
+    "zh-Hans": "云际巡航",
+    "en": "Cloud Cruise"
+  },
+  "description": {
+    "zh-Hans": "拖动飞机或上下调整高度，穿过移动的闸门。",
+    "en": "Fly through moving gates and hold altitude."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "Cloud Cruise",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-Cloud-Cruise.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-Cloud-Cruise.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-Cloud-Cruise.git"
+        }
+      ]
+    }
+  ]
+}

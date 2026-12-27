@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-lsd-opening",
+  "status": "active",
+  "title": {
+    "zh-Hans": "灵数奇缘 · 开场动画",
+    "en": "LSD-Opening"
+  },
+  "description": {
+    "zh-Hans": "实时播放三维开场动画，逐镜头查看场景与角色。",
+    "en": "Explore a real-time 3D opening sequence shot by shot."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "LSD-Opening",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-LSD-Opening.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-LSD-Opening.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-LSD-Opening.git"
+        }
+      ]
+    }
+  ]
+}

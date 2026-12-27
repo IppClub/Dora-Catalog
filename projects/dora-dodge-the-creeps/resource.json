@@ -1,0 +1,57 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "dora-dodge-the-creeps",
+  "status": "active",
+  "title": {
+    "zh-Hans": "Dodge the Creeps",
+    "en": "Dodge the Creeps"
+  },
+  "description": {
+    "zh-Hans": "躲开从四周涌来的敌人，尽可能久地生存。",
+    "en": "Dodge incoming enemies and survive as long as possible."
+  },
+  "categories": [
+    "Dora",
+    "Game"
+  ],
+  "tags": [
+    "mobile-feed",
+    "dora",
+    "touch",
+    "keyboard",
+    "gamepad"
+  ],
+  "license": {
+    "status": "confirmed",
+    "spdx": "MIT",
+    "file": "LICENSE"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "Dodge the Creeps",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "latest",
+      "publishedAt": "2026-12-27T00:00:00.000Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/ippclub/Dora-Dodge-the-Creeps.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://github.com/ippclub/Dora-Dodge-the-Creeps.git"
+        },
+        {
+          "role": "mirror",
+          "url": "https://gitee.com/ippclub/Dora-Dodge-the-Creeps.git"
+        }
+      ]
+    }
+  ]
+}
