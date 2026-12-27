@@ -1,0 +1,48 @@
+{
+  "$schema": "../../schema/resource-v1.schema.json",
+  "schemaVersion": 1,
+  "id": "ktr-2026-17",
+  "status": "active",
+  "title": {
+    "zh-Hans": "幽魂大陆",
+    "en": "Phantom Land"
+  },
+  "description": {
+    "zh-Hans": "点选棋子，沿绿格走到“开始游戏”。拖动骰子获得行动点。首次选关若黑屏，请退出试玩后重进。",
+    "en": "Tap your piece and follow the green tiles to Start. Drag the die to roll. If level selection goes black the first time, exit and relaunch."
+  },
+  "categories": [
+    "Game",
+    "2026 开源游戏开发大赛",
+    "KTR 掌机赛道"
+  ],
+  "tags": [
+    "mobile-feed",
+    "ktr-2026",
+    "touch",
+    "dora"
+  ],
+  "license": {
+    "status": "pending"
+  },
+  "runnable": true,
+  "entrypoints": [
+    {
+      "name": "幽魂大陆",
+      "path": "init.lua"
+    }
+  ],
+  "versions": [
+    {
+      "name": "v1.0.6",
+      "publishedAt": "2026-12-06T12:09:50Z",
+      "sources": [
+        {
+          "role": "upstream",
+          "url": "https://gitcode.com/2401_88209890/PhantomLand.git"
+        }
+      ],
+      "tag": "v1.0.6"
+    }
+  ]
+}
